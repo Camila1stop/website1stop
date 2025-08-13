@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<link href="favicon.png" rel="icon" type="image/png"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>1 Stop Mortgage Group | Fast, Friendly Home Loans</title>
+<meta content="Mortgage broker specializing in FHA, VA, Conventional, USDA, Non-QM and Commercial loans. Get pre-approved fast. Join our team of loan originators." name="description"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23005bbb' d='M8 28L32 8l24 20v24a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4V28z'/%3E%3Cpath fill='%23fff' d='M24 52h-8V34h8v18zm24 0H32V34h16v18z'/%3E%3C/svg%3E" rel="icon"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<style>
+    /* Base + reset */
+    :root{
+      --brand:#0e6cff;
+      --brand-2:#00b894;
+      --ink:#111827;
+      --muted:#6b7280;
+      --bg:#f8fafc;
+      --card:#ffffff;
+      --ring:rgba(14,108,255,.35);
+      --shadow: 0 10px 30px rgba(0,0,0,.08);
+      --radius:14px;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji"; color:var(--ink); background:var(--bg); line-height:1.5}
+    a{color:var(--brand); text-decoration:none}
+    img{max-width:100%; display:block}
+    .container{width:min(1100px, 92%); margin-inline:auto}
+    .btn{display:inline-block; padding:12px 18px; border-radius:12px; font-weight:600; background:var(--brand); color:white; border:0; box-shadow:var(--shadow); cursor:pointer}
+    .btn.secondary{background:var(--brand-2)}
+    .btn.link{background:transparent; color:var(--brand); box-shadow:none; padding:0}
+    .section{padding:60px 0}
+    .card{background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow)}
+    .badge{display:inline-block; padding:6px 10px; border-radius:999px; background:rgba(14,108,255,.08); color:var(--brand); font-weight:700; font-size:12px; letter-spacing:.02em}
+    .muted{color:var(--muted)}
+    header.site{position:sticky; top:0; z-index:10; background:rgba(255,255,255,.8); backdrop-filter:saturate(150%) blur(8px); border-bottom:1px solid #eef2f7}
+    header .bar{display:flex; align-items:center; justify-content:space-between; padding:12px 0}
+    .logo{display:flex; align-items:center; gap:10px; font-weight:800; font-size:18px}
+    .logo .mark{width:28px; height:28px; border-radius:7px; background:linear-gradient(135deg,var(--brand),var(--brand-2)); display:grid; place-items:center; color:white; font-weight:900}
+    nav a{margin-left:18px; font-weight:600; color:#1f2937}
+    nav a:hover{color:var(--brand)}
+    /* Hero */
+    .hero{padding:60px 0 30px; display:grid; gap:30px; align-items:center}
+    @media(min-width:900px){.hero{grid-template-columns:1.1fr .9fr; padding:80px 0}}
+    .hero h1{font-size:clamp(28px, 2.4vw + 16px, 48px); line-height:1.1; margin:0 0 14px}
+    .hero p{font-size:18px; color:#374151}
+    .hero .features{display:flex; gap:14px; flex-wrap:wrap; margin:12px 0 18px}
+    .hero .features span{background:white; border:1px solid #eef2f7; padding:8px 12px; border-radius:999px; font-weight:600; font-size:13px}
+    /* Form */
+    form.lead{background:var(--card); padding:22px; border-radius:18px; box-shadow:var(--shadow); border:1px solid #eef2f7}
+    .grid{display:grid; gap:14px}
+    @media(min-width:720px){.grid.cols-2{grid-template-columns:1fr 1fr}}
+    label{font-weight:600; font-size:13px; color:#374151}
+    input,select,textarea{width:100%; padding:12px 12px; border-radius:12px; border:1px solid #dbe3ef; font-size:16px; background:#fff}
+    input:focus,select:focus,textarea:focus{outline:none; border-color:var(--brand); box-shadow:0 0 0 4px var(--ring)}
+    .help{font-size:12px; color:var(--muted)}
+    .row{display:flex; gap:12px; align-items:center}
+    .row .grow{flex:1}
+    /* Products */
+    .products .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-top:16px}
+    .products .card{padding:18px; border:1px solid #eef2f7}
+    .card h3{margin:0 0 8px}
+    /* Closed deals */
+    .deals .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px}
+    .deal{overflow:hidden}
+    .deal .img{ display:block; background:#dbeafe; overflow:hidden; }
+    .deal .body{padding:14px 16px}
+    /* Reviews */
+    .reviews .wrap{display:grid; gap:16px}
+    .review{padding:18px; border:1px solid #eef2f7}
+    .carousel{position:relative; overflow:hidden}
+    .track{display:flex; transition:transform .4s ease}
+    .carousel .controls{display:flex; justify-content:center; gap:10px; margin-top:10px}
+    .dot{width:10px; height:10px; border-radius:50%; background:#cfd8ea; border:0}
+    .dot.active{background:var(--brand)}
+    /* CTA banner */
+    .cta{background:linear-gradient(135deg, rgba(14,108,255,.08), rgba(0,184,148,.08)); border:1px solid #e6eef9}
+    .cta .inner{display:grid; gap:14px; align-items:center}
+    @media(min-width:900px){.cta .inner{grid-template-columns:1fr auto}}
+    footer{padding:40px 0; color:#425066}
+  
+    
+    .deals .card .body { position: static; padding: 10px 0 0 0; }
+    
+        /* Closed Loans image sizing */
+        .deal .img img { width:100%; height:auto; display:block; }
+        .deal .body { padding:12px 16px 16px; }
+        </style>
+<script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FinancialService",
+    "name":"1 Stop Mortgage Group",
+    "url":"https://1stopmortgagegroup.com",
+    "logo":"https://1stopmortgagegroup.com/images/logo.png",
+    "areaServed":"US",
+    "foundingDate":"2025",
+    "description":"Mortgage broker offering FHA, VA, Conventional, USDA, Non-QM and Commercial loans.",
+    "telephone":"+1",
+    "address":{
+      "@type":"PostalAddress",
+      "addressCountry":"US"
+    }
+  }
+  </script>
+</head>
+<body>
+<header class="site">
+<div class="container bar">
+<div class="logo"><span class="mark">1</span> 1 Stop Mortgage Group</div>
+<nav>
+<a href="#products">Loan Products</a>
+<a href="#deals">Closed Loans</a>
+<a href="#reviews">Reviews</a>
+<a href="#careers">Careers</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="section hero container">
+<div>
+<span class="badge">Fast approvals • Competitive rates</span>
+<h1>Home loans made simple.</h1>
+<p>We broker the best fit across FHA, VA, Conventional, USDA, Jumbo, Non‑QM and Commercial loans. Get options in minutes, not weeks.</p>
+<div class="features">
+<span>No hard credit pull to see options*</span>
+<span>Close as fast as 14 days</span>
+<span>Self-employed friendly</span>
+<span>Low down-payment programs</span>
+</div>
+<div class="row">
+<a class="btn" href="#lead-form">Get pre‑approved</a>
+<a class="btn secondary" href="#careers">Hire us / Join us</a>
+</div>
+<p class="help">*Pre-qualification does not affect your credit score.</p>
+</div>
+<form action="/thank-you.html" class="lead" data-netlify="true" id="lead-form" method="POST" name="lead" netlify="" netlify-honeypot="bot-field">
+<!-- Netlify required hidden input -->
+<input name="form-name" type="hidden" value="lead"/>
+<!-- Formspree fallback (replace with your endpoint if using GitHub Pages) -->
+<!-- <form id="lead-form" class="lead" action="https://formspree.io/f/YOUR_ID" method="POST"> -->
+<div class="grid cols-2">
+<div>
+<label for="name">Full name</label>
+<input id="name" name="name" placeholder="Jane Smith" required=""/>
+</div>
+<div>
+<label for="email">Email</label>
+<input id="email" name="email" placeholder="you@email.com" required="" type="email"/>
+</div>
+<div>
+<label for="phone">Phone</label>
+<input id="phone" name="phone" placeholder="(555) 123‑4567" type="tel"/>
+</div>
+<div>
+<label for="state">Property state</label>
+<input id="state" name="state" placeholder="e.g., FL"/>
+</div>
+<div>
+<label for="type">Loan type</label>
+<select id="type" name="loan_type" required="">
+<option disabled="" selected="" value="">Select loan type</option>
+<option>Residential</option>
+<option>FHA</option>
+<option>VA</option>
+<option>Conventional</option>
+<option>USDA</option>
+<option>Jumbo</option>
+<option>Commercial</option>
+<option>Non-QM</option>
+<option>Other</option>
+</select>
+</div>
+<div>
+<label for="amount">Loan amount (approx)</label>
+<input id="amount" min="0" name="loan_amount" placeholder="350000" step="1000" type="number"/>
+</div>
+<div>
+<label for="credit">Credit score</label>
+<select id="credit" name="credit_score">
+<option value="">Prefer not to say</option>
+<option>760+</option>
+<option>720–759</option>
+<option>680–719</option>
+<option>640–679</option>
+<option>580–639</option>
+<option>Below 580</option>
+</select>
+</div>
+<div class="row">
+<input id="is_lo" name="is_loan_officer" type="checkbox" value="yes"/>
+<label for="is_lo">I'm a loan officer interested in opportunities</label>
+</div>
+</div>
+<div style="display:none">
+<label>Don’t fill this out: <input name="bot-field"/></label>
+</div>
+<div>
+<label for="message">Tell us about your goals</label>
+<textarea id="message" name="message" placeholder="Purchase, refi, first-time buyer, DSCR, bank statement program, etc." rows="3"></textarea>
+</div>
+<div class="row">
+<input id="consent" required="" type="checkbox"/>
+<label for="consent">I agree to be contacted by phone, email, or text about my inquiry.</label>
+</div>
+<div class="row" style="justify-content:space-between; align-items:center">
+<span class="help">By submitting, you agree to our <a href="/privacy.html">Privacy Policy</a>.</span>
+<button class="btn" type="submit">Submit</button>
+</div>
+</form>
+</section>
+<section class="calculator-section" id="calculator" style="padding:40px 20px; background:#f4f4f4;">
+<div style="max-width:600px;margin:auto;text-align:center;">
+<h2>Pre-Qualification Calculator</h2>
+<p>Estimate what you may qualify for based on your income and debts. For the most accurate calculation, include all your monthly debts (credit cards, loans, etc.).</p>
+<div style="margin:20px 0;">
+<label>Monthly Income: <input id="income" style="padding:10px; margin:10px;" type="number"/></label><br/>
+<label>Monthly Debts: <input id="debts" style="padding:10px; margin:10px;" type="number"/></label><br/>
+<button onclick="calculateMortgage()" style="background:#C19A6B;color:white;padding:10px 20px;border:none;cursor:pointer;">Calculate</button>
+</div>
+<p id="calc-result" style="font-weight:bold;"></p>
+</div>
+</section>
+<script>
+function calculateMortgage() {
+  let income = parseFloat(document.getElementById('income').value) || 0;
+  let debts = parseFloat(document.getElementById('debts').value) || 0;
+  let result = (income * 0.43) - debts;
+  document.getElementById('calc-result').innerText = 
+    result > 0 
+    ? "Estimated max monthly payment: $" + result.toFixed(2) 
+    : "Please enter valid numbers.";
+}
+</script>
+<section class="section products container" id="products">
+<h2>Loan Products</h2>
+<p class="muted">We match you with the right program and lender — no one-size-fits-all.</p>
+<div class="cards">
+<div class="card"><h3>Residential</h3><p>Primary, secondary, and investment properties with flexible terms.</p></div>
+<div class="card"><h3>FHA</h3><p>Low down payment and more flexible guidelines for qualifying buyers.</p></div>
+<div class="card"><h3>VA</h3><p>Zero down for eligible veterans and active-duty service members.</p></div>
+<div class="card"><h3>Conventional</h3><p>Great rates for well-qualified borrowers with standard documentation.</p></div>
+<div class="card"><h3>USDA</h3><p>Zero down in eligible rural areas with income limits.</p></div>
+<div class="card"><h3>Jumbo</h3><p>High-balance loans for luxury and high-cost markets.</p></div>
+<div class="card"><h3>Commercial</h3><p>Multifamily, mixed-use, and other commercial financing options.</p></div>
+<div class="card"><h3>Non‑QM</h3><p>Bank statement, DSCR, ITIN, asset‑depletion and self‑employed friendly solutions.</p></div>
+</div>
+</section>
+<section class="section deals container" id="deals">
+<h2>Closed Loans</h2>
+<div class="cards">
+<article class="card deal">
+<div class="img"><img alt="Titusville, FL home" src="images/titusville.jpg"/></div>
+<div class="body">
+<h3>VA Rate &amp; Term Refi</h3>
+<p>Titusville, FL</p>
+</div>
+</article>
+<article class="card deal">
+<div class="img"><img alt="Fort Lauderdale, FL home" src="images/fort-lauderdale.jpg"/></div>
+<div class="body">
+<h3>$485,000 • FHA</h3>
+<p>Fort Lauderdale, FL</p>
+</div>
+</article>
+<article class="card deal">
+<div class="img"><img alt="Miami, FL home" src="images/miami.jpg"/></div>
+<div class="body">
+<h3>$940,000 • Jumbo</h3>
+<p>Miami, FL</p>
+</div>
+</article>
+</div>
+</section>
+<section class="section reviews container" id="reviews">
+<h2>Reviews</h2>
+<div class="carousel card">
+<div class="track" id="review-track">
+<div class="review" style="min-width:100%">
+<p>“Smooth process from application to closing. Clear communication and a great rate!”</p>
+<p class="muted">— M. Johnson</p>
+</div>
+<div class="review" style="min-width:100%">
+<p>“They found me a Non‑QM option when the banks said no. Highly recommend.”</p>
+<p class="muted">— M. Chen</p>
+</div>
+<div class="review" style="min-width:100%">
+<p>“As a veteran, the VA loan was effortless. Closed earlier than expected.”</p>
+<p class="muted">— S. Rivera</p>
+</div>
+</div>
+<div class="controls">
+<button aria-label="Slide 1" class="dot"></button>
+<button aria-label="Slide 2" class="dot"></button>
+<button aria-label="Slide 3" class="dot"></button>
+</div>
+</div>
+</section>
+<section class="section container cta card" id="careers">
+<div class="inner">
+<div>
+<h2>Loan Originators — grow with us</h2>
+<ul>
+<li>Broker access to multiple lenders and pricing engines</li>
+<li>Competitive splits + fast underwriting</li>
+<li>Marketing support and pre‑qualified lead flow</li>
+<li>Remote‑friendly. Licensing support available.</li>
+</ul>
+</div>
+<div>
+<a class="btn secondary" href="#lead-form" onclick="document.getElementById('is_lo').checked=true">I'm interested</a>
+</div>
+</div>
+</section>
+<section class="section container" id="contact"><div class="contact-info"><p>Email: <a href="mailto:camila@1stopmortgagegroup.com">camila@1stopmortgagegroup.com</a></p><p>Phone: <a href="tel:3056195382">305-619-5382</a></p><p>NMLS: Company #2746999 | Personal NMLS #2627702</p></div>
+
+
+</section>
+</main>
+<footer class="container">
+<div class="row" style="justify-content:space-between; align-items:center">
+<p>© <span id="year"></span> 1 Stop Mortgage Group • All rights reserved.</p>
+<a class="link" href="/privacy.html">Privacy Policy</a>
+</div>
+</footer>
+<script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple reviews carousel
+    const track = document.getElementById('review-track');
+    const dots = Array.from(document.querySelectorAll('.dot'));
+    let idx = 0;
+    function go(n){
+      idx = (n + dots.length) % dots.length;
+      track.style.transform = `translateX(-${idx*100}%)`;
+      dots.forEach((d,i)=>d.classList.toggle('active', i===idx));
+    }
+    dots.forEach((d,i)=>d.addEventListener('click', ()=>go(i)));
+    go(0);
+  </script>
+<footer style="background:#333;color:white;padding:20px;text-align:center;">
+
+<p>© 2025 1 Stop Mortgage Group. All rights reserved.</p>
+</footer>
+</body>
+</html>
